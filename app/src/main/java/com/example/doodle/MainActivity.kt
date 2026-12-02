@@ -33,7 +33,7 @@ val palette = listOf(
     Color.Black, Color.Red, Color(0xFFFF9800),
     Color(0xFF4CAF50), Color.Blue, Color(0xFF9C27B0)
 )
-
+//
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
