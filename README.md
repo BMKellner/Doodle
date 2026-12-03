@@ -18,3 +18,6 @@ A simple Android doodle app made with Jetpack Compose.
 - https://developer.android.com/develop/ui/compose/touch-input/pointer-input/understand-gestures
 - https://developer.android.com/develop/ui/compose/phases
 - Claude (Anthropic) – AI help with the code
+
+- ## Acknowledgments
+I used Claude (Anthropic) to explain kotlin, generate code snippet and draft readme, I reviewed, ran, and tested the code myself and can explain how it works.
